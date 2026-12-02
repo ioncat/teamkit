@@ -1,5 +1,12 @@
 # TeamKit
 
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/hero-dark.svg">
+  <img src="./assets/readme/hero-light.svg" width="100%" alt="TeamKit: spec, plan, build, review, QA on a stage, merge of verified work only">
+</picture>
+</p>
+
 **Helps you set up, run and operate a team of Claude Code agents, from spec to merge.**
 
 TeamKit is a practical take on **Spec-Driven Development**: the spec (user story and acceptance criteria) comes first, agents build against it, independent checks hold the work to it. It builds on ideas from [GitHub Spec Kit](https://github.com/github/spec-kit) and adds what Spec Kit leaves out: a team of agents with separate roles, and gates before anything reaches your live system.
@@ -23,20 +30,12 @@ Roles are plain Markdown briefs: add a role, give one deeper skills (a checklist
 
 ## How a project runs
 
-```mermaid
-flowchart LR
-    O([You]) -->|/teamkit:init| P["Product Manager<br/>what to build and why"]
-    P --> A["Business Analyst<br/>specs: stories + criteria"]
-    P -.-> C
-    A --> C["CTO<br/>architecture, plan"]
-    C --> T
-    subgraph T["Delivery Team"]
-        direction TB
-        B[Backend] ~~~ F[Frontend]
-        Q[QA] ~~~ R[Reviewer]
-    end
-    T -->|iterates spec by spec| MVP([MVP])
-```
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/workflow-dark.svg">
+  <img src="./assets/readme/workflow-light.svg" width="100%" alt="You, then the Product Manager, the Business Analyst and the CTO, then the Delivery Team of Backend, Frontend, Reviewer and QA, then the MVP; gates: independent review, QA on a stage, your decision on money, live data and irreversible steps">
+</picture>
+</p>
 
 1. **The Product Manager** (an agent) interviews you: what you want to build, for whom, what problem it solves and what value it gives, what goes first.
 2. **The Business Analyst** formalises it into specs (user stories, acceptance criteria): the Spec-Driven Development documentation. The CTO may join this step early.

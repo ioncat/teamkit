@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+<title id="title">TeamKit</title>
+<desc id="desc">TeamKit: set up, run and operate a team of Claude Code agents, from spec to merge. The flow: spec, plan, build, review, QA on a stage, merge of verified work only.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#59636E"/></marker></defs>
+<rect x="0.5" y="0.5" width="1199" height="399" rx="16" fill="#FFFFFF" stroke="#D1D9E0"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="1136" y="72" text-anchor="end" font-size="16" fill="#59636E">Spec-Driven Development for Claude Code</text>
+<text x="64" y="128" font-size="72" font-weight="700" fill="#1F2328">TeamKit</text>
+<text x="64" y="180" font-size="28" fill="#59636E">Set up, run and operate a team of Claude Code agents,</text>
+<text x="64" y="216" font-size="28" fill="#59636E">from spec to merge.</text>
+<rect x="64" y="252" width="150" height="48" rx="24" fill="#0E7C66"/>
+<text x="139.0" y="283" text-anchor="middle" font-size="20" font-weight="600" fill="#FFFFFF">Spec</text>
+<text x="139.0" y="328" text-anchor="middle" font-size="16" fill="#59636E">story + criteria</text>
+<line x1="220" y1="276.0" x2="242" y2="276.0" stroke="#59636E" stroke-width="2" marker-end="url(#a)"/>
+<rect x="248.75" y="252.75" width="148.5" height="46.5" rx="24" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.5"/>
+<text x="323.0" y="283" text-anchor="middle" font-size="20" font-weight="600" fill="#1F2328">Plan</text>
+<text x="323.0" y="328" text-anchor="middle" font-size="16" fill="#59636E">CTO</text>
+<line x1="404" y1="276.0" x2="426" y2="276.0" stroke="#59636E" stroke-width="2" marker-end="url(#a)"/>
+<rect x="432.75" y="252.75" width="148.5" height="46.5" rx="24" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.5"/>
+<text x="507.0" y="283" text-anchor="middle" font-size="20" font-weight="600" fill="#1F2328">Build</text>
+<text x="507.0" y="328" text-anchor="middle" font-size="16" fill="#59636E">Backend · Frontend</text>
+<line x1="588" y1="276.0" x2="610" y2="276.0" stroke="#59636E" stroke-width="2" marker-end="url(#a)"/>
+<rect x="616.75" y="252.75" width="148.5" height="46.5" rx="24" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.5"/>
+<text x="691.0" y="283" text-anchor="middle" font-size="20" font-weight="600" fill="#1F2328">Review</text>
+<text x="691.0" y="328" text-anchor="middle" font-size="16" fill="#59636E">Reviewer</text>
+<line x1="772" y1="276.0" x2="794" y2="276.0" stroke="#59636E" stroke-width="2" marker-end="url(#a)"/>
+<rect x="800.75" y="252.75" width="148.5" height="46.5" rx="24" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.5"/>
+<text x="875.0" y="283" text-anchor="middle" font-size="20" font-weight="600" fill="#1F2328">QA</text>
+<text x="875.0" y="328" text-anchor="middle" font-size="16" fill="#59636E">on a stage</text>
+<line x1="956" y1="276.0" x2="978" y2="276.0" stroke="#59636E" stroke-width="2" marker-end="url(#a)"/>
+<rect x="984" y="252" width="150" height="48" rx="24" fill="#0E7C66"/>
+<text x="1059.0" y="283" text-anchor="middle" font-size="20" font-weight="600" fill="#FFFFFF">Merge</text>
+<text x="1059.0" y="328" text-anchor="middle" font-size="16" fill="#59636E">verified only</text>
+</g>
+</svg>
