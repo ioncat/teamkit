@@ -9,6 +9,10 @@
 
 **Helps you set up, run and operate a team of Claude Code agents, from spec to merge.**
 
+> [!NOTE]
+> TeamKit is in active development (0.4.x): commands, file layout and rules may change between versions.
+> Free to use, change and share under the [MIT License](LICENSE); provided as is, without warranty.
+
 TeamKit is a practical take on **Spec-Driven Development**: the spec (user story and acceptance criteria) comes first, agents build against it, independent checks hold the work to it. It builds on ideas from [GitHub Spec Kit](https://github.com/github/spec-kit) and adds what Spec Kit leaves out: a team of agents with separate roles, and gates before anything reaches your live system.
 
 For anyone who builds a real product with [Claude Code](https://claude.com/claude-code) and has outgrown one long chat.
@@ -130,4 +134,4 @@ Examples: a new project, plan only: `python "<path to teamkit>/tools/new_project
 
 - Roles: [`docs/team/roles/`](docs/team/roles/) · Rules: [`docs/team/AGENT_TEAM_RULES.md`](docs/team/AGENT_TEAM_RULES.md) · Method: [`docs/agentic-sdlc-v1.md`](docs/agentic-sdlc-v1.md)
 - Status: young, version 0.4.4 ([changelog](TEAMKIT_CHANGELOG.md)); extracted from daily work on a real product; the plugin is a prototype.
-- License: MIT.
+- License: [MIT](LICENSE).
