@@ -13,11 +13,16 @@
 > TeamKit is in active development (0.4.x): commands, file layout and rules may change between versions.
 > Free to use, change and share under the [MIT License](LICENSE); provided as is, without warranty.
 
-TeamKit is a practical take on **Spec-Driven Development**: the spec (user story and acceptance criteria) comes first, agents build against it, independent checks hold the work to it. It builds on ideas from [GitHub Spec Kit](https://github.com/github/spec-kit) and adds what Spec Kit leaves out: a team of agents with separate roles, and gates before anything reaches your live system.
+### Business & product impact
 
-For anyone who builds a real product with [Claude Code](https://claude.com/claude-code) and has outgrown one long chat.
+- **One product person runs a full delivery team.** A solo PM or a small team gets product, analysis, architecture, build, review and QA as separate roles, without hiring for each.
+- **Predictable quality.** Every change starts from a user story with acceptance criteria, gets an independent review and passes QA on a stage before it reaches users.
+- **Safe for live data.** Money, live data and irreversible steps always wait for a human decision; adoption has a dry run and an undo.
+- **Proven on a real product:** TeamKit runs the delivery of Career Agent, a desktop app built by one PM with agents (190+ delivered tasks, 8,000+ automated tests).
 
 ## Why a team, not one agent
+
+TeamKit is a practical take on **Spec-Driven Development**, built on ideas from [GitHub Spec Kit](https://github.com/github/spec-kit): the spec comes first, agents build against it, independent checks hold the work to it, and a team of roles with gates sits between the spec and your live system.
 
 One agent doing everything mixes product questions, code, reviews and tests in one context: it forgets, drifts and grades its own work. In TeamKit each agent is a separate session that knows one area well and keeps its context clean; agents hand work to each other through files and the tracker, not through one long chat.
 
